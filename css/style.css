@@ -1,4 +1,4 @@
-/* Sidney Felinto — versão 2 */
+/* Sidney Felinto â€” versÃ£o 2 */
 :root {
   --paper: #f7f5f0; --sand: #eee9e0; --ink: #292722; --muted: #716b62;
   --gold: #b69a70; --line: #dcd6cc; --white: #fffefa;
@@ -22,6 +22,7 @@ a { color: inherit; text-decoration: none; } button { font: inherit; }
 .hero { min-height: min(740px, calc(100svh - 88px)); position: relative; overflow: hidden; display: flex; align-items: flex-end; color: white; background: #4d4338; }
 .hero-image, .hero-shade { position: absolute; inset: 0; }
 .hero-image { background-image: url("https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=2200&q=85"); background-position: center 45%; background-size: cover; transform: scale(1.015); animation: hero-reveal 1.2s ease-out both; }
+@media (min-width: 761px) { .hero-image { background-position: center 32%; } }
 .hero-shade { background: linear-gradient(90deg, rgba(20,18,16,.56), rgba(20,18,16,.23) 55%, rgba(20,18,16,.06)), linear-gradient(0deg, rgba(20,18,16,.44), transparent 54%); }
 .hero-content { position: relative; z-index: 1; padding: 0 9.2% 9.5%; max-width: 920px; }
 .eyebrow { color: var(--gold); font-size: 9px; letter-spacing: .24em; line-height: 1.7; margin: 0 0 22px; }
@@ -150,7 +151,7 @@ body.modal-open { overflow: hidden; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
 
-/* Botão flutuante do WhatsApp */
+/* BotÃ£o flutuante do WhatsApp */
 .whatsapp-float {
   position: fixed; right: 25px; bottom: 24px; z-index: 30;
   display: inline-flex; align-items: center; gap: 10px;
@@ -167,13 +168,13 @@ body.modal-open { overflow: hidden; }
   .whatsapp-float svg { width: 27px; height: 27px; }
 }
 
-/* Página Sobre */
+/* PÃ¡gina Sobre */
 .about-page-intro { padding-top: 150px; padding-bottom: 42px; }
 .about-page-intro h1 { font-family: "Cormorant Garamond", serif; font-weight: 400; font-size: clamp(2.5rem, 5vw, 5rem); line-height: .98; letter-spacing: -.035em; margin: 18px 0 0; }
 .about-page-intro h1 em { font-weight: 400; }
 @media (max-width: 700px) { .about-page-intro { padding-top: 112px; padding-bottom: 26px; } }
 
-/* Refinamento dos ícones: traço fino, marfim e dourado suave */
+/* Refinamento dos Ã­cones: traÃ§o fino, marfim e dourado suave */
 .icon-arrow { display: inline-flex; align-items: center; justify-content: center; width: 1.2em; height: 1.2em; margin-left: .55rem; vertical-align: -0.18em; color: var(--accent, #a08c6b); }
 .icon-arrow svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.45; stroke-linecap: round; stroke-linejoin: round; }
 .film-card { position: relative; }
@@ -194,7 +195,7 @@ body.modal-open { overflow: hidden; }
 .play-icon svg { width: 21px !important; height: 21px !important; fill: currentColor !important; }
 .film-card:hover .play-icon { background: rgba(20,18,16,.28) !important; transform: translate(-50%, -50%) scale(1.04) !important; }
 
-/* Ícone de play minimalista, seguindo a referência enviada */
+/* Ãcone de play minimalista, seguindo a referÃªncia enviada */
 .film-play { background: transparent !important; }
 .play-icon {
   width: 60px !important;
@@ -217,7 +218,7 @@ body.modal-open { overflow: hidden; }
   transform: translate(-50%, -50%) scale(1.03) !important;
 }
 
-/* Ajuste final do play conforme a referência enviada: círculo fino e triângulo pequeno */
+/* Ajuste final do play conforme a referÃªncia enviada: cÃ­rculo fino e triÃ¢ngulo pequeno */
 .film-play {
   top: 50% !important;
   width: 60px !important;
@@ -256,7 +257,7 @@ body.modal-open { overflow: hidden; }
 }
 .film-card:hover .film-play .play-icon { transform: none !important; }
 
-/* Vídeo de apresentação do Sidney */
+/* VÃ­deo de apresentaÃ§Ã£o do Sidney */
 .sidney-video { display: grid; grid-template-columns: .8fr 1.2fr; align-items: center; gap: clamp(32px, 7vw, 100px); padding-top: 100px; padding-bottom: 100px; }
 .sidney-video-copy h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(42px, 5vw, 68px); line-height: 1; margin: 14px 0 22px; }
 .sidney-video-copy h2 em { font-weight: 400; }
@@ -270,14 +271,14 @@ body.modal-open { overflow: hidden; }
   .sidney-video-copy h2 { font-size: 46px; }
 }
 
-/* Capa do vídeo de apresentação dentro de “Histórias em movimento” */
+/* Capa do vÃ­deo de apresentaÃ§Ã£o dentro de â€œHistÃ³rias em movimentoâ€ */
 .sidney-film-image {
   background-image: url("https://img.youtube.com/vi/uWzU8NwRR3k/maxresdefault.jpg");
   background-position: center;
   background-size: cover;
 }
 
-/* Player de vídeo sempre em widescreen 16:9 */
+/* Player de vÃ­deo sempre em widescreen 16:9 */
 .video-modal { padding: 5vw; }
 .modal-content { width: min(100%, 1100px); }
 .video-frame { width: 100%; aspect-ratio: 16 / 9; height: auto; background: #000; overflow: hidden; }
@@ -287,7 +288,7 @@ body.modal-open { overflow: hidden; }
   .modal-content { width: 100%; }
 }
 
-/* Mantém todas as capas do portfólio em widescreen 16:9 */
+/* MantÃ©m todas as capas do portfÃ³lio em widescreen 16:9 */
 .film-image {
   display: block;
   width: 100%;
@@ -307,7 +308,7 @@ body.modal-open { overflow: hidden; }
 .video-frame iframe { width: 100%; height: 100%; display: block; border: 0; }
 
 
-/* Centraliza o botão de play exatamente no centro da capa 16:9 */
+/* Centraliza o botÃ£o de play exatamente no centro da capa 16:9 */
 .film-play {
   top: 50% !important;
   left: 50% !important;
@@ -317,8 +318,8 @@ body.modal-open { overflow: hidden; }
   transform: translate(-50%, -50%) !important;
 }
 
-/* Correção definitiva: o botão de play fica dentro da própria capa,
-   portanto o centro é calculado sobre a imagem 16:9, não sobre o card inteiro. */
+/* CorreÃ§Ã£o definitiva: o botÃ£o de play fica dentro da prÃ³pria capa,
+   portanto o centro Ã© calculado sobre a imagem 16:9, nÃ£o sobre o card inteiro. */
 .film-image > .film-play {
   position: absolute !important;
   top: 50% !important;
@@ -335,9 +336,9 @@ body.modal-open { overflow: hidden; }
   transform: translate(-50%, -50%) !important;
 }
 
-/* V21 — zoom orgânico e contínuo na capa do portfólio */
+/* V21 â€” zoom orgÃ¢nico e contÃ­nuo na capa do portfÃ³lio */
 .film-image {
-  /* Um tamanho inicial numérico permite interpolação real; cover -> 104% não anima suavemente. */
+  /* Um tamanho inicial numÃ©rico permite interpolaÃ§Ã£o real; cover -> 104% nÃ£o anima suavemente. */
   background-size: 100% 100%;
   transition: background-size 1.8s cubic-bezier(.2,.65,.3,1), filter 1.8s ease;
   isolation: isolate;
@@ -382,7 +383,7 @@ body.modal-open { overflow: hidden; }
 }
 
 
-/* Somente o cartão do Reels usa a proporção vertical original do Instagram (9:16). */
+/* Somente o cartÃ£o do Reels usa a proporÃ§Ã£o vertical original do Instagram (9:16). */
 .instagram-reel-card .instagram-reel-cover {
   aspect-ratio: 9 / 16 !important;
   width: 100%;
