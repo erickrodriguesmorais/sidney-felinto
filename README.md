@@ -1,14 +1,9 @@
-# Sidney Felinto — Versão 24
+# Sidney Felinto — versão 28
 
-Atualizações nesta versão:
-- Cartão do Instagram Reels em proporção vertical 9:16, seguindo o formato original do Instagram.
-- Título atualizado para “Gabriella e Felippe” e categoria “Pré Wedding”.
-- Ao clicar, o Reel abre incorporado na janela modal dentro do site.
+## Alterações
+- Substituído `assets/hero-capa.mp4` pelo vídeo otimizado enviado pelo usuário, sem recompressão ou redução adicional de qualidade.
+- Ajustado `css/style.css` para usar `object-fit: contain` e centralizar o vídeo, evitando cortes da imagem em desktop e celular.
+- O vídeo mantém a proporção original 16:9. Em telas com proporção diferente, podem aparecer áreas livres ao redor do vídeo; isso é intencional para preservar o quadro completo.
 
-Observação: a capa real do Instagram não é disponibilizada automaticamente por este site estático. O cartão mantém uma capa gráfica até que seja fornecida uma imagem/thumbnail do vídeo. A reprodução incorporada depende das permissões e disponibilidade do Reel no Instagram.
-
-
-Versão 25: corrigida a proporção das capas. Todas as capas de filmes voltam para 16:9; somente o cartão do Reels de Gabriella e Felippe usa 9:16. O player do Reels continua vertical.
-
-
-Versão 26: o ícone ao lado de ‘VAMOS CONVERSAR’ foi substituído por uma seta SVG minimalista para evitar que iOS/Safari mostre um emoji azul. Nenhuma outra área foi alterada.
+## Publicação
+Envie o conteúdo desta pasta para a raiz do repositório GitHub Pages, substituindo os arquivos existentes, e faça o commit.
