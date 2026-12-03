@@ -1,7 +1,7 @@
 // CONFIGURAÇÃO: substitua pelos dados oficiais de Sidney.
 const SITE_CONFIG = {
   whatsappNumber: "558388719979", // Número informado para Sidney
-  instagramUrl: ""    // Ex.: "https://www.instagram.com/usuario/"
+  instagramUrl: "https://www.instagram.com/sidneyfelinto/"
 };
 
 const yearElement = document.getElementById("year");

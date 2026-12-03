@@ -150,9 +150,13 @@ body.modal-open { overflow: hidden; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
 
-/* Botão flutuante do WhatsApp */
-.whatsapp-float {
+/* Atalhos flutuantes de redes sociais */
+.social-floats {
   position: fixed; right: 25px; bottom: 24px; z-index: 30;
+  display: flex; align-items: center; gap: 12px;
+}
+.whatsapp-float {
+  position: relative;
   display: inline-flex; align-items: center; gap: 10px;
   padding: 13px 17px 13px 13px; border-radius: 999px;
   background: #287D55; color: #fff; box-shadow: 0 8px 28px rgba(22,50,34,.22);
@@ -426,5 +430,83 @@ body.modal-open { overflow: hidden; }
   .film-card .film-image,
   .film-card-large .film-image {
     aspect-ratio: 16 / 9 !important;
+  }
+}
+
+
+/* Botão flutuante do Instagram, alinhado ao WhatsApp */
+.instagram-float {
+  width: 51px; height: 51px; flex: 0 0 51px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+  box-shadow: 0 8px 28px rgba(65,35,65,.22);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.instagram-float svg { width: 25px; height: 25px; }
+.instagram-float:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 11px 30px rgba(65,35,65,.3);
+}
+.social-floats a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .social-floats { right: 16px; bottom: 16px; gap: 10px; }
+  .instagram-float { width: 53px; height: 53px; flex-basis: 53px; }
+}
+
+
+/* V37 — posicionamento robusto dos atalhos flutuantes, sem sobreposição */
+.social-floats {
+  position: fixed !important;
+  right: 25px !important;
+  bottom: 24px !important;
+  z-index: 1000 !important;
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 16px !important;
+  width: max-content !important;
+  max-width: calc(100vw - 32px) !important;
+}
+
+.social-floats .instagram-float {
+  position: relative !important;
+  inset: auto !important;
+  display: inline-flex !important;
+  flex: 0 0 53px !important;
+  width: 53px !important;
+  height: 53px !important;
+  margin: 0 !important;
+}
+
+.social-floats .whatsapp-float {
+  position: relative !important;
+  inset: auto !important;
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: 53px !important;
+  height: 53px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 760px) {
+  .social-floats {
+    right: 16px !important;
+    bottom: 16px !important;
+    gap: 14px !important;
+  }
+  .social-floats .whatsapp-float {
+    width: 53px !important;
+    min-width: 53px !important;
+    padding: 13px !important;
   }
 }
