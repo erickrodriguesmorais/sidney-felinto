@@ -82,3 +82,19 @@ if (modal && modalClose && modalMessage && videoFrame && player) {
   modal.addEventListener("click", event => { if (event.target === modal) closeVideo(); });
   document.addEventListener("keydown", event => { if (event.key === "Escape" && modal.classList.contains("is-open")) closeVideo(); });
 }
+
+
+// Botão "Voltar ao topo": rolagem explícita para evitar falhas do link de âncora.
+const backToTop = document.getElementById("back-to-top");
+if (backToTop) {
+  backToTop.addEventListener("click", event => {
+    event.preventDefault();
+    window.scrollTo({ top: 0, left: 0, behavior: "smooth" });
+    // Fallback para navegadores que não executam a rolagem suave.
+    if (window.scrollY > 0) {
+      window.setTimeout(() => {
+        if (window.scrollY > 0) window.scrollTo(0, 0);
+      }, 700);
+    }
+  });
+}
