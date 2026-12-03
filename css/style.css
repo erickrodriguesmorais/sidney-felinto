@@ -382,42 +382,6 @@ body.modal-open { overflow: hidden; }
 }
 
 
-/* Somente o cartão do Reels usa a proporção vertical original do Instagram (9:16). */
-.instagram-reel-card .instagram-reel-cover {
-  aspect-ratio: 9 / 16 !important;
-  width: 100%;
-  min-height: 0;
-  background: radial-gradient(circle at 20% 20%, #665044 0, transparent 42%), linear-gradient(135deg, #211d1a 0%, #4b3a32 48%, #9c8159 100%);
-  display: grid;
-  place-items: center;
-  transition: filter .5s ease;
-}
-.instagram-reel-card:hover .instagram-reel-cover { filter: brightness(1.08); }
-.instagram-reel-mark { position: absolute; width: 58px; height: 58px; opacity: .78; }
-.instagram-reel-mark svg { width: 100%; height: 100%; fill: none; stroke: rgba(255,255,255,.9); stroke-width: 1.4; }
-.instagram-reel-card .film-play { top: 50% !important; }
-.instagram-reel-card .film-caption { padding-top: 19px; }
-@media (max-width: 760px) {
-  .instagram-reel-card .instagram-reel-cover { aspect-ratio: 9 / 16 !important; }
-}
-
-/* Instagram Reel modal: keep the vertical Reel inside the portfolio site. */
-.video-frame.instagram-frame {
-  width: min(420px, 90vw);
-  aspect-ratio: 9 / 16;
-  height: min(78vh, 746px);
-  margin: 0 auto;
-  background: #000;
-  overflow: hidden;
-}
-.video-frame.instagram-frame iframe {
-  width: 100%;
-  height: 100%;
-  aspect-ratio: 9 / 16;
-  border: 0;
-}
-
-
 /* Vídeo de fundo da capa — preenche toda a área da hero */
 .hero-video {
   position: absolute;
@@ -433,3 +397,34 @@ body.modal-open { overflow: hidden; }
 .hero-image { z-index: 0; }
 .hero-shade { z-index: 1; }
 .hero-content, .hero-index, .hero-note { z-index: 2; }
+
+
+
+/* V32: miniaturas uniformes em 16:9, sem barras pretas */
+.film-card .film-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9 !important;
+  height: auto;
+  min-height: 0;
+  overflow: hidden;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat;
+}
+
+/* Amplia discretamente as capas para eliminar letterbox incorporado nas imagens */
+.film-card .film-image[style*="background-image"] {
+  background-size: 112% auto !important;
+}
+
+.film-card-large .film-image {
+  aspect-ratio: 16 / 9 !important;
+}
+
+@media (max-width: 760px) {
+  .film-card .film-image,
+  .film-card-large .film-image {
+    aspect-ratio: 16 / 9 !important;
+  }
+}

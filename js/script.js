@@ -48,26 +48,15 @@ let lastFocusedElement = null;
 function openVideo(card) {
   lastFocusedElement = card;
   const videoId = card.dataset.video;
-  const instagramReel = card.dataset.instagramReel;
   modal.setAttribute("aria-label", card.dataset.title || "Filme");
   modal.classList.add("is-open");
   modal.setAttribute("aria-hidden", "false");
   document.body.classList.add("modal-open");
-  if (instagramReel) {
-    modalMessage.hidden = true;
-    videoFrame.hidden = false;
-    videoFrame.classList.add("instagram-frame");
-    player.title = "Reels do Instagram";
-    player.referrerPolicy = "strict-origin-when-cross-origin";
-    player.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-    player.src = `${instagramReel.replace(/\/$/, "")}/embed`;
-  } else if (!videoId || videoId.startsWith("SUBSTITUA_")) {
-    videoFrame.classList.remove("instagram-frame");
+  if (!videoId || videoId.startsWith("SUBSTITUA_")) {
     modalMessage.hidden = false;
     videoFrame.hidden = true;
     player.src = "";
   } else {
-    videoFrame.classList.remove("instagram-frame");
     player.title = card.dataset.title || "Filme de Sidney Felinto";
     modalMessage.hidden = true;
     videoFrame.hidden = false;
